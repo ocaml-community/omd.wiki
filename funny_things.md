@@ -2,7 +2,7 @@
 
 One funny thing I tried is to run omd's output through omd over and over again... to see what it'd look like (well, I'd simply expect some slowdown and for omd to reach the fix point after one or 2 additional iterations). It turned out that I had to launch a lot (really, a lot) of instances of omd to observe some slowdown.
 
-```
+```bash
 $ time echo '<a><img></img></a>' |omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd|omd
 <p><a><img></img></a></p>
 
@@ -17,7 +17,7 @@ It's not 174 times slower than just one instance of omd, the growth is not linea
 Then, I wondered how pandoc would do; just being curious.
 So I replaced all 174 instances of omd by pandoc... Well, it took quite some time, enough for me to wonder if something went wrong or not. Surprisingly, here's the output, verbatim:
 
-```
+```bash
 $ time echo '<a><img></img></a>' |pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc|pandoc
 <p>
 <a><img></img></a>
