@@ -1,0 +1,12 @@
+### 2.0 release
+
+- Include extensions or stick to standard markdown?
+- What to do with the "tag" support?
+
+- Expose an AST in the library or a module signature for the client (or both)?
+
+### Post 2.0
+
+- Extension API
+- Unicode
+- Parser/Lexer improvements
