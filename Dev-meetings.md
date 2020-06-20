@@ -7,6 +7,8 @@
 
 - Expose an AST in the library or a module signature for the client (or both)?
 
+- Who will take care of publishing OPAM package?
+
 ### Post 2.0
 
 - Extension API
