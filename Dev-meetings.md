@@ -9,6 +9,8 @@
 
 - Who will take care of publishing OPAM package?
 
+- Minimum OCaml version?
+
 ### Post 2.0
 
 - Extension API
