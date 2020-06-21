@@ -4,11 +4,8 @@
 
 - Include extensions or stick to standard markdown?
 - What to do with the "tag" support?
-
 - Expose an AST in the library or a module signature for the client (or both)?
-
 - Who will take care of publishing OPAM package?
-
 - Minimum OCaml version?
 
 ### Post 2.0
