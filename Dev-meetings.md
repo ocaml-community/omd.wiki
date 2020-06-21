@@ -24,3 +24,4 @@
   Maybe better to expose a backend *signature*, plus a number of backends. In principle the signature will
   have to support the operations needed by the core and *all* extensions. When adding an extension, the backend
   signature will have to be extended which means a backwards-incompatible change.
+- A more extensible approach would be to use objects and class types for backends instead of modules.
