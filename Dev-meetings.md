@@ -23,3 +23,5 @@
 - Allow user to write their own extensions?
 - Fix a number of extensions, but have them being optional?
 - No extensions?
+- Expose concrete AST? If yes, then every time we add an extension it needs to be added to the backend.
+  Maybe better to expose a backend *signature*, plus a number of backends.
