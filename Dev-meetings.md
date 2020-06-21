@@ -16,3 +16,10 @@
 - Extension API
 - Unicode
 - Parser/Lexer improvements
+
+### General discussion about extensions
+
+- Hard code a number of extensions?
+- Allow user to write their own extensions?
+- Fix a number of extensions, but have them being optional?
+- No extensions?
