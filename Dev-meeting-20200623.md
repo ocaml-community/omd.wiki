@@ -1,9 +1,9 @@
-## Attendees
+### Attendees
 
 - Charles-Edouard Lecat (@clecat)
 - Nicolás Ojeda Bär (@nojb)
 
-## General direction of the project
+### General direction of the project
 
 We agreed that the project should aim for:
 
