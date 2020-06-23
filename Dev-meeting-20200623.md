@@ -24,6 +24,7 @@ As per the above point, we decided
 - Keep the "attributes" and "definition lists" extension written by @clecat
 - Remove the "tag" extension which is "non-standard"
 - Try to get a "2.0alpha" release out the door and see if we get any feedback.
+- @clecat volunteers to take care of OPAM packaging
 
 With respect to Omd 1.0, the new version has much better support for Markdown (passes the majority of Commonmark spec tests), and exposes a nicer AST for programmatic use. On the other hand, most of the "extra" functionality has been lost in the rewrite (anything apart from Markdown-to-HTML conversion).
 
