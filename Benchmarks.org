@@ -15,7 +15,7 @@ Details:
 - [[https://github.com/markedjs/marked][Marked]] is a javascript implementation that was "built for speed". I used the current master (c8783a3c), run with node v10.8.0.
 - [[https://github.com/jgm/pandoc][Pandoc]] is a versatile format-conversion tool. I used version 2.9.2.1. Different markdown dialects supported by Pandoc have different parsing performance, so I used the simplest dialect, =markdown_strict=.
 - [[https://kramdown.gettalong.org/][kramdown]] is a popular Ruby markdown engine, used by default in Jekyll.
-  (Different dialects are supported, I used the simplest dialect =markdown=.)
+  (Different dialects are supported, I used the simplest dialect =markdown=. Ruby 2.7.2.)
 - The "omd 2.x" version (bc07ade77) is essentially the current master branch (December 2020).
 - The "omd 1.x" version (9de620c) is a commit after the last 1.x release, the first I found that would compile fine on my machine.).
 
