@@ -19,9 +19,9 @@ Details:
 
 ** In-process vs. Multi-process workflows
 
-If you have a lot of average-sized Markdown files, is there a speed difference to processing all of them in a single =omd= invocation, or invoking a separate process for each? The question depends on your operating system. Below are ballpark numbers from December 2020, on a recent Linux machine; `test1.md` is the markdown-it README (307 lines, dense markup), `test10.md` has 10 copies of it (3070 lines), etc.
+If you have a lot of average-sized Markdown files, is there a speed difference to processing all of them in a single =omd= invocation, or invoking a separate process for each? The question depends on your operating system. Below are ballpark numbers from December 2020, on a recent Linux machine; =test1.md= is the markdown-it README (307 lines, dense markup), =test10.md= has 10 copies of it (3070 lines), etc.
 
-```
+```shell
 # one process per input file
 $ /usr/bin/time -f "%e (%MKio)" bash -c 'for i in $(seq 1 1000); do ./omd.exe ../test1.md; done > /dev/null'
 2.09 (3876Kio)
@@ -43,4 +43,4 @@ $ /usr/bin/time -f "%e (%MKio)" bash -c 'for i in $(seq 1 10); do ./omd.exe ../t
 0.69 (17316Kio)
 ```
 
-The result show that processing 307 lines of Markdown takes time comparable to the process invocation logic: launching 10 processes for 10 input files is 3x slower than launching one process on those 10 input files, or on a single file that concatenates those inputs. On the other hand, larger groupings (per 100, per 1000) do not make a difference.
+The results suggest that processing 307 lines of Markdown takes time comparable to the process invocation logic: launching 10 processes for 10 input files is 3x slower than launching one process on those 10 input files, or on a single file that concatenates those inputs. On the other hand, larger groupings (per 100, per 1000) do not make a difference.
